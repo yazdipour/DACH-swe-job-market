@@ -3,301 +3,281 @@
   "role_family": "ai engineer",
   "skill": "ai_agents",
   "skill_category": "genai",
-  "n_postings": 35,
-  "role_postings": 155,
-  "pct_role_postings": 22.6,
-  "avg_age_days": 69.0,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "n_postings": 34,
+  "role_postings": 156,
+  "pct_role_postings": 21.8,
+  "avg_age_days": 71.9,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "ai engineer",
   "skill": "llm",
   "skill_category": "genai",
   "n_postings": 19,
-  "role_postings": 155,
-  "pct_role_postings": 12.3,
-  "avg_age_days": 68.6,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "role_postings": 156,
+  "pct_role_postings": 12.2,
+  "avg_age_days": 69.4,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "ai engineer",
   "skill": "java",
   "skill_category": "language",
-  "n_postings": 11,
-  "role_postings": 155,
-  "pct_role_postings": 7.1,
-  "avg_age_days": 27.8,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "n_postings": 10,
+  "role_postings": 156,
+  "pct_role_postings": 6.4,
+  "avg_age_days": 29.8,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "ai engineer",
   "skill": "rag",
   "skill_category": "genai",
-  "n_postings": 8,
-  "role_postings": 155,
-  "pct_role_postings": 5.2,
-  "avg_age_days": 56.3,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "n_postings": 9,
+  "role_postings": 156,
+  "pct_role_postings": 5.8,
+  "avg_age_days": 50.4,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "ai engineer",
-  "skill": "python",
-  "skill_category": "language",
+  "skill": "genai",
+  "skill_category": "genai",
   "n_postings": 5,
-  "role_postings": 155,
+  "role_postings": 156,
   "pct_role_postings": 3.2,
-  "avg_age_days": 65.8,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "avg_age_days": 40.8,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "ai engineer",
   "skill": "openai_api",
   "skill_category": "genai",
   "n_postings": 5,
-  "role_postings": 155,
+  "role_postings": 156,
   "pct_role_postings": 3.2,
-  "avg_age_days": 44.0,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "avg_age_days": 45.0,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "ai engineer",
-  "skill": "genai",
-  "skill_category": "genai",
+  "skill": "python",
+  "skill_category": "language",
   "n_postings": 4,
-  "role_postings": 155,
+  "role_postings": 156,
   "pct_role_postings": 2.6,
-  "avg_age_days": 50.0,
-  "snapshot_date": "2026-12-23T00:00:00.000"
- },
- {
-  "role_family": "ai engineer",
-  "skill": "nlp",
-  "skill_category": "nlp_cv",
-  "n_postings": 3,
-  "role_postings": 155,
-  "pct_role_postings": 1.9,
-  "avg_age_days": 39.3,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "avg_age_days": 75.3,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "ai engineer",
   "skill": "javascript",
   "skill_category": "language",
   "n_postings": 3,
-  "role_postings": 155,
+  "role_postings": 156,
   "pct_role_postings": 1.9,
-  "avg_age_days": 51.3,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "avg_age_days": 52.3,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "ai engineer",
   "skill": "ai_eval",
   "skill_category": "genai",
   "n_postings": 3,
-  "role_postings": 155,
+  "role_postings": 156,
   "pct_role_postings": 1.9,
-  "avg_age_days": 82.7,
-  "snapshot_date": "2026-12-23T00:00:00.000"
- },
- {
-  "role_family": "data analyst",
-  "skill": "python",
-  "skill_category": "language",
-  "n_postings": 3,
-  "role_postings": 99,
-  "pct_role_postings": 3.0,
-  "avg_age_days": 3.0,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "avg_age_days": 83.7,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "data engineer",
   "skill": "databricks",
   "skill_category": "platform",
   "n_postings": 13,
-  "role_postings": 193,
-  "pct_role_postings": 6.7,
-  "avg_age_days": 40.8,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "role_postings": 190,
+  "pct_role_postings": 6.8,
+  "avg_age_days": 41.8,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "data engineer",
   "skill": "azure",
   "skill_category": "cloud",
-  "n_postings": 10,
-  "role_postings": 193,
-  "pct_role_postings": 5.2,
-  "avg_age_days": 22.1,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "n_postings": 11,
+  "role_postings": 190,
+  "pct_role_postings": 5.8,
+  "avg_age_days": 20.7,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "data engineer",
   "skill": "sql",
   "skill_category": "language",
-  "n_postings": 10,
-  "role_postings": 193,
-  "pct_role_postings": 5.2,
-  "avg_age_days": 42.8,
-  "snapshot_date": "2026-12-23T00:00:00.000"
- },
- {
-  "role_family": "data engineer",
-  "skill": "datawarehouse",
-  "skill_category": "practice",
-  "n_postings": 7,
-  "role_postings": 193,
-  "pct_role_postings": 3.6,
-  "avg_age_days": 78.9,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "n_postings": 8,
+  "role_postings": 190,
+  "pct_role_postings": 4.2,
+  "avg_age_days": 53.5,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "data engineer",
   "skill": "etl",
   "skill_category": "practice",
   "n_postings": 6,
-  "role_postings": 193,
-  "pct_role_postings": 3.1,
-  "avg_age_days": 114.2,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "role_postings": 190,
+  "pct_role_postings": 3.2,
+  "avg_age_days": 115.2,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "data engineer",
   "skill": "snowflake",
   "skill_category": "warehouse",
   "n_postings": 6,
-  "role_postings": 193,
-  "pct_role_postings": 3.1,
-  "avg_age_days": 49.0,
-  "snapshot_date": "2026-12-23T00:00:00.000"
- },
- {
-  "role_family": "data engineer",
-  "skill": "dbt",
-  "skill_category": "transform",
-  "n_postings": 5,
-  "role_postings": 193,
-  "pct_role_postings": 2.6,
-  "avg_age_days": 13.0,
-  "snapshot_date": "2026-12-23T00:00:00.000"
- },
- {
-  "role_family": "data engineer",
-  "skill": "sap",
-  "skill_category": "enterprise",
-  "n_postings": 5,
-  "role_postings": 193,
-  "pct_role_postings": 2.6,
-  "avg_age_days": 50.2,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "role_postings": 190,
+  "pct_role_postings": 3.2,
+  "avg_age_days": 50.0,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "data engineer",
   "skill": "python",
   "skill_category": "language",
   "n_postings": 5,
-  "role_postings": 193,
+  "role_postings": 190,
   "pct_role_postings": 2.6,
-  "avg_age_days": 65.8,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "avg_age_days": 66.8,
+  "snapshot_date": "2026-12-24T00:00:00.000"
+ },
+ {
+  "role_family": "data engineer",
+  "skill": "datawarehouse",
+  "skill_category": "practice",
+  "n_postings": 5,
+  "role_postings": 190,
+  "pct_role_postings": 2.6,
+  "avg_age_days": 110.6,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "data engineer",
   "skill": "cicd",
   "skill_category": "devops",
   "n_postings": 3,
-  "role_postings": 193,
+  "role_postings": 190,
   "pct_role_postings": 1.6,
-  "avg_age_days": 36.3,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "avg_age_days": 37.3,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "data engineer",
-  "skill": "javascript",
-  "skill_category": "language",
+  "skill": "dbt",
+  "skill_category": "transform",
   "n_postings": 3,
-  "role_postings": 193,
+  "role_postings": 190,
   "pct_role_postings": 1.6,
-  "avg_age_days": 29.3,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "avg_age_days": 21.3,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "data engineer",
   "skill": "spark",
   "skill_category": "processing",
   "n_postings": 3,
-  "role_postings": 193,
+  "role_postings": 190,
   "pct_role_postings": 1.6,
-  "avg_age_days": 85.3,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "avg_age_days": 86.3,
+  "snapshot_date": "2026-12-24T00:00:00.000"
+ },
+ {
+  "role_family": "data engineer",
+  "skill": "sap",
+  "skill_category": "enterprise",
+  "n_postings": 3,
+  "role_postings": 190,
+  "pct_role_postings": 1.6,
+  "avg_age_days": 83.3,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "data engineer",
   "skill": "aws",
   "skill_category": "cloud",
   "n_postings": 3,
-  "role_postings": 193,
+  "role_postings": 190,
   "pct_role_postings": 1.6,
-  "avg_age_days": 85.3,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "avg_age_days": 86.3,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "data scientist",
   "skill": "ai_agents",
   "skill_category": "genai",
   "n_postings": 10,
-  "role_postings": 124,
-  "pct_role_postings": 8.1,
-  "avg_age_days": 51.5,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "role_postings": 130,
+  "pct_role_postings": 7.7,
+  "avg_age_days": 52.5,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "data scientist",
   "skill": "llm",
   "skill_category": "genai",
   "n_postings": 9,
-  "role_postings": 124,
-  "pct_role_postings": 7.3,
-  "avg_age_days": 71.4,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "role_postings": 130,
+  "pct_role_postings": 6.9,
+  "avg_age_days": 72.4,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "data scientist",
   "skill": "python",
   "skill_category": "language",
-  "n_postings": 7,
-  "role_postings": 124,
-  "pct_role_postings": 5.6,
-  "avg_age_days": 15.1,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "n_postings": 8,
+  "role_postings": 130,
+  "pct_role_postings": 6.2,
+  "avg_age_days": 14.3,
+  "snapshot_date": "2026-12-24T00:00:00.000"
+ },
+ {
+  "role_family": "data scientist",
+  "skill": "sql",
+  "skill_category": "language",
+  "n_postings": 4,
+  "role_postings": 130,
+  "pct_role_postings": 3.1,
+  "avg_age_days": 12.8,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "data scientist",
   "skill": "genai",
   "skill_category": "genai",
   "n_postings": 4,
-  "role_postings": 124,
-  "pct_role_postings": 3.2,
-  "avg_age_days": 109.0,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "role_postings": 130,
+  "pct_role_postings": 3.1,
+  "avg_age_days": 110.0,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "data scientist",
-  "skill": "sql",
+  "skill": "r_lang",
   "skill_category": "language",
   "n_postings": 3,
-  "role_postings": 124,
-  "pct_role_postings": 2.4,
-  "avg_age_days": 15.7,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "role_postings": 130,
+  "pct_role_postings": 2.3,
+  "avg_age_days": 17.0,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "data scientist",
   "skill": "sap",
   "skill_category": "enterprise",
   "n_postings": 3,
-  "role_postings": 124,
-  "pct_role_postings": 2.4,
-  "avg_age_days": 118.0,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "role_postings": 130,
+  "pct_role_postings": 2.3,
+  "avg_age_days": 119.0,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "devops / cloud",
@@ -306,8 +286,8 @@
   "n_postings": 3,
   "role_postings": 54,
   "pct_role_postings": 5.6,
-  "avg_age_days": 47.7,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "avg_age_days": 48.7,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "devops / cloud",
@@ -316,207 +296,197 @@
   "n_postings": 3,
   "role_postings": 54,
   "pct_role_postings": 5.6,
-  "avg_age_days": 152.7,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "avg_age_days": 153.7,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "genai / llm",
   "skill": "ai_agents",
   "skill_category": "genai",
-  "n_postings": 60,
-  "role_postings": 77,
-  "pct_role_postings": 77.9,
-  "avg_age_days": 61.5,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "n_postings": 56,
+  "role_postings": 73,
+  "pct_role_postings": 76.7,
+  "avg_age_days": 58.4,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "genai / llm",
   "skill": "llm",
   "skill_category": "genai",
-  "n_postings": 17,
-  "role_postings": 77,
-  "pct_role_postings": 22.1,
-  "avg_age_days": 55.5,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "n_postings": 16,
+  "role_postings": 73,
+  "pct_role_postings": 21.9,
+  "avg_age_days": 54.2,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "genai / llm",
   "skill": "genai",
   "skill_category": "genai",
   "n_postings": 10,
-  "role_postings": 77,
-  "pct_role_postings": 13.0,
-  "avg_age_days": 82.0,
-  "snapshot_date": "2026-12-23T00:00:00.000"
- },
- {
-  "role_family": "genai / llm",
-  "skill": "ai_eval",
-  "skill_category": "genai",
-  "n_postings": 6,
-  "role_postings": 77,
-  "pct_role_postings": 7.8,
-  "avg_age_days": 77.8,
-  "snapshot_date": "2026-12-23T00:00:00.000"
- },
- {
-  "role_family": "genai / llm",
-  "skill": "python",
-  "skill_category": "language",
-  "n_postings": 5,
-  "role_postings": 77,
-  "pct_role_postings": 6.5,
-  "avg_age_days": 40.0,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "role_postings": 73,
+  "pct_role_postings": 13.7,
+  "avg_age_days": 82.2,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "genai / llm",
   "skill": "rag",
   "skill_category": "genai",
-  "n_postings": 5,
-  "role_postings": 77,
-  "pct_role_postings": 6.5,
-  "avg_age_days": 38.0,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "n_postings": 4,
+  "role_postings": 73,
+  "pct_role_postings": 5.5,
+  "avg_age_days": 31.8,
+  "snapshot_date": "2026-12-24T00:00:00.000"
+ },
+ {
+  "role_family": "genai / llm",
+  "skill": "python",
+  "skill_category": "language",
+  "n_postings": 4,
+  "role_postings": 73,
+  "pct_role_postings": 5.5,
+  "avg_age_days": 49.0,
+  "snapshot_date": "2026-12-24T00:00:00.000"
+ },
+ {
+  "role_family": "genai / llm",
+  "skill": "ai_eval",
+  "skill_category": "genai",
+  "n_postings": 4,
+  "role_postings": 73,
+  "pct_role_postings": 5.5,
+  "avg_age_days": 104.5,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "genai / llm",
   "skill": "sap",
   "skill_category": "enterprise",
   "n_postings": 4,
-  "role_postings": 77,
-  "pct_role_postings": 5.2,
-  "avg_age_days": 22.3,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "role_postings": 73,
+  "pct_role_postings": 5.5,
+  "avg_age_days": 23.3,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "genai / llm",
   "skill": "javascript",
   "skill_category": "language",
   "n_postings": 4,
-  "role_postings": 77,
-  "pct_role_postings": 5.2,
-  "avg_age_days": 109.8,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "role_postings": 73,
+  "pct_role_postings": 5.5,
+  "avg_age_days": 110.8,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "genai / llm",
   "skill": "aws",
   "skill_category": "cloud",
   "n_postings": 3,
-  "role_postings": 77,
-  "pct_role_postings": 3.9,
-  "avg_age_days": 32.3,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "role_postings": 73,
+  "pct_role_postings": 4.1,
+  "avg_age_days": 30.7,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "ml engineer",
   "skill": "cv",
   "skill_category": "nlp_cv",
   "n_postings": 13,
-  "role_postings": 90,
-  "pct_role_postings": 14.4,
-  "avg_age_days": 38.2,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "role_postings": 84,
+  "pct_role_postings": 15.5,
+  "avg_age_days": 39.2,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "ml engineer",
   "skill": "ai_agents",
   "skill_category": "genai",
-  "n_postings": 8,
-  "role_postings": 90,
-  "pct_role_postings": 8.9,
-  "avg_age_days": 66.4,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "n_postings": 7,
+  "role_postings": 84,
+  "pct_role_postings": 8.3,
+  "avg_age_days": 74.7,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "ml engineer",
   "skill": "deeplearning",
   "skill_category": "nlp_cv",
-  "n_postings": 7,
-  "role_postings": 90,
-  "pct_role_postings": 7.8,
-  "avg_age_days": 14.1,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "n_postings": 5,
+  "role_postings": 84,
+  "pct_role_postings": 6.0,
+  "avg_age_days": 18.4,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "ml engineer",
   "skill": "llm",
   "skill_category": "genai",
-  "n_postings": 6,
-  "role_postings": 90,
-  "pct_role_postings": 6.7,
-  "avg_age_days": 46.5,
-  "snapshot_date": "2026-12-23T00:00:00.000"
- },
- {
-  "role_family": "ml engineer",
-  "skill": "python",
-  "skill_category": "language",
-  "n_postings": 3,
-  "role_postings": 90,
-  "pct_role_postings": 3.3,
-  "avg_age_days": 74.0,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "n_postings": 4,
+  "role_postings": 84,
+  "pct_role_postings": 4.8,
+  "avg_age_days": 65.5,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "mlops",
   "skill": "llm",
   "skill_category": "genai",
   "n_postings": 7,
-  "role_postings": 53,
-  "pct_role_postings": 13.2,
-  "avg_age_days": 96.1,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "role_postings": 51,
+  "pct_role_postings": 13.7,
+  "avg_age_days": 97.1,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "mlops",
   "skill": "aws",
   "skill_category": "cloud",
-  "n_postings": 6,
-  "role_postings": 53,
-  "pct_role_postings": 11.3,
-  "avg_age_days": 17.8,
-  "snapshot_date": "2026-12-23T00:00:00.000"
- },
- {
-  "role_family": "mlops",
-  "skill": "rag",
-  "skill_category": "genai",
-  "n_postings": 3,
-  "role_postings": 53,
-  "pct_role_postings": 5.7,
-  "avg_age_days": 7.7,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "n_postings": 4,
+  "role_postings": 51,
+  "pct_role_postings": 7.8,
+  "avg_age_days": 21.0,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "mlops",
   "skill": "kubernetes",
   "skill_category": "devops",
   "n_postings": 3,
-  "role_postings": 53,
-  "pct_role_postings": 5.7,
-  "avg_age_days": 13.0,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "role_postings": 51,
+  "pct_role_postings": 5.9,
+  "avg_age_days": 12.0,
+  "snapshot_date": "2026-12-24T00:00:00.000"
+ },
+ {
+  "role_family": "mlops",
+  "skill": "rag",
+  "skill_category": "genai",
+  "n_postings": 3,
+  "role_postings": 51,
+  "pct_role_postings": 5.9,
+  "avg_age_days": 8.7,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "mlops",
   "skill": "ai_agents",
   "skill_category": "genai",
   "n_postings": 3,
-  "role_postings": 53,
-  "pct_role_postings": 5.7,
-  "avg_age_days": 27.7,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "role_postings": 51,
+  "pct_role_postings": 5.9,
+  "avg_age_days": 28.7,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "mlops",
   "skill": "genai",
   "skill_category": "genai",
   "n_postings": 3,
-  "role_postings": 53,
-  "pct_role_postings": 5.7,
-  "avg_age_days": 125.0,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "role_postings": 51,
+  "pct_role_postings": 5.9,
+  "avg_age_days": 126.0,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  }
 ]
