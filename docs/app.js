@@ -1845,12 +1845,30 @@ let POSTINGS = [], ppage = 1;
    ranked first. Strict AND kept handing back "no matches" as soon as
    someone picked three things. */
 let PSKILLS = new Set();
+let PEXCL = new Set();
 const rSkills = r => Array.isArray(r.skills) ? r.skills : [];
 const pHits = r => {
   const sk = rSkills(r);
   let n = 0;
   PSKILLS.forEach(x => { if (sk.includes(x)) n++; });
   return n;
+};
+const pExclTerms = () => {
+  const out = new Set(PEXCL);
+  const raw = ($p("pexclude-in") && $p("pexclude-in").value) || "";
+  raw.split(",").forEach(s => {
+    const t = s.trim().toLowerCase();
+    if (t) out.add(t);
+  });
+  return [...out];
+};
+const pHasExcluded = (r, terms) => {
+  if (!terms.length) return false;
+  const title = (r.title   || "").toLowerCase();
+  const comp  = (r.company || "").toLowerCase();
+  const sk    = rSkills(r);
+  return terms.some(t =>
+    title.includes(t) || comp.includes(t) || sk.some(s => s.includes(t)));
 };
 
 const $p = id => document.getElementById(id);
@@ -1866,12 +1884,25 @@ function pFill(sel, values, allLabel, label) {
       .join("");
 }
 
+function pAgeMatch(age, val) {
+  if (!val) return true;
+  if (val === "0-7")   return age <= 7;
+  if (val === "8-14")  return age >= 8  && age <= 14;
+  if (val === "15-30") return age >= 15 && age <= 30;
+  if (val === "31-60") return age >= 31 && age <= 60;
+  if (val === "61-90") return age >= 61 && age <= 90;
+  if (val === "91+")   return age > 90;
+  return true;
+}
+
 function pFiltered() {
   const q    = ($p("pq").value || "").trim().toLowerCase();
   const fam  = $p("pfam").value;
   const ctry = $p("pctry").value;
   const city = $p("pcity").value;
   const sen  = $p("psen").value;
+  const age  = $p("page").value;
+  const excl = pExclTerms();
 
   let out = POSTINGS.filter(r =>
     (!fam  || r.role_family === fam) &&
@@ -1880,7 +1911,9 @@ function pFiltered() {
        so do several smaller names */
     (!city || `${r.country}|${r.city}` === city) &&
     (!sen  || r.seniority   === sen) &&
+    pAgeMatch(r.age_days, age) &&
     (!PSKILLS.size || pHits(r) > 0) &&
+    !pHasExcluded(r, excl) &&
     (!q    || (r.title   || "").toLowerCase().includes(q)
            || (r.company || "").toLowerCase().includes(q)
            || rSkills(r).some(sk => sk.includes(q))));
@@ -2001,6 +2034,7 @@ function pRender() {
     : `<tr><td colspan="6" class="empty">
          No postings match those filters.</td></tr>`;
 
+  const excl = pExclTerms();
   $p("pcount").textContent = rows.length
     ? `Showing ${(from + 1).toLocaleString()}-` +
       `${(from + slice.length).toLocaleString()} of ` +
@@ -2010,6 +2044,7 @@ function pRender() {
         ? `  ·  naming ${PSKILLS.size > 1 ? "any of " : ""}` +
           `${[...PSKILLS].join(", ")}` +
           (PSKILLS.size > 1 ? ", best matches first" : "") : "") +
+      (excl.length ? `  ·  excluding ${excl.join(", ")}` : "") +
       (rows.length < POSTINGS.length
         ? `  ·  filtered from ${POSTINGS.length.toLocaleString()}` : "")
     : `No matches out of ${POSTINGS.length.toLocaleString()} postings` +
@@ -2031,6 +2066,7 @@ function esc(s) {
    a drill-down never inherits a city left over from browsing. */
 let pCitiesRefresh = () => {};
 let pSkillsRefresh = () => {};
+let pExclRefresh   = () => {};
 
 function openPostings(filter) {
   const sec = $p("postings-section");
@@ -2040,8 +2076,12 @@ function openPostings(filter) {
   $p("pctry").value = filter.country  || "";
   $p("pcity").value = "";
   $p("psen").value  = filter.seniority || "";
+  $p("page").value  = filter.age       || "";
   PSKILLS = new Set(filter.skills || []);
+  PEXCL   = new Set((filter.exclude || []).map(s => s.trim().toLowerCase()).filter(Boolean));
+  if ($p("pexclude-in")) $p("pexclude-in").value = "";
   pSkillsRefresh();
+  pExclRefresh();
   pCitiesRefresh();
   if (filter.city) $p("pcity").value = filter.city;
   /* A drill-down is a "show me these" gesture, so lead with the ones
@@ -2136,6 +2176,86 @@ get("postings").then(d => {
   });
   pSkillChips();
 
+  /* ---- filter-out keywords -------------------------------------- */
+  function pExclChips() {
+    const box  = $p("pexclude-chips");
+    const foot = $p("pexclude-foot");
+    if (!box) return;
+    box.innerHTML = [...PEXCL].map(w =>
+      `<button type="button" data-excl="${esc(w)}" ` +
+      `title="Remove excluded keyword">` +
+      `${esc(w)}<span class="x" aria-hidden="true">&#10005;</span></button>`
+    ).join("");
+    if (foot) foot.hidden = !PEXCL.size;
+  }
+  pExclRefresh = pExclChips;
+
+  function pAddExcl() {
+    const inp = $p("pexclude-in");
+    if (!inp) return;
+    let added = false;
+    inp.value.split(",").forEach(s => {
+      const t = s.trim().toLowerCase();
+      if (t) { PEXCL.add(t); added = true; }
+    });
+    if (added) {
+      inp.value = "";
+      pExclChips();
+      ppage = 1;
+      pRender();
+    }
+  }
+
+  const exclIn = $p("pexclude-in");
+  if (exclIn) {
+    exclIn.addEventListener("input", () => {
+      if (exclIn.value.includes(",")) {
+        const parts = exclIn.value.split(",");
+        const tail  = parts.pop();
+        let added = false;
+        parts.forEach(s => {
+          const t = s.trim().toLowerCase();
+          if (t) { PEXCL.add(t); added = true; }
+        });
+        if (added) {
+          exclIn.value = tail.trimStart();
+          pExclChips();
+        }
+      }
+      ppage = 1;
+      pRender();
+    });
+    exclIn.addEventListener("keydown", e => {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        pAddExcl();
+      }
+    });
+  }
+  if ($p("pexclude-add")) {
+    $p("pexclude-add").addEventListener("click", pAddExcl);
+  }
+  if ($p("pexclude-chips")) {
+    $p("pexclude-chips").addEventListener("click", e => {
+      const b = e.target.closest("button[data-excl]");
+      if (!b) return;
+      PEXCL.delete(b.dataset.excl);
+      pExclChips();
+      ppage = 1;
+      pRender();
+    });
+  }
+  if ($p("pexclude-clear")) {
+    $p("pexclude-clear").addEventListener("click", () => {
+      PEXCL.clear();
+      if ($p("pexclude-in")) $p("pexclude-in").value = "";
+      pExclChips();
+      ppage = 1;
+      pRender();
+    });
+  }
+  pExclChips();
+
   /* ---- city list ------------------------------------------------
      Rebuilt whenever the country changes, so picking Austria does not
      leave 200 German cities in the dropdown. Ordered by posting count
@@ -2170,7 +2290,7 @@ get("postings").then(d => {
   pCitiesRefresh = pCities;
   pCities();
 
-  ["pq", "pfam", "pctry", "pcity", "psen", "psort"].forEach(id =>
+  ["pq", "pfam", "pctry", "pcity", "psen", "page", "psort"].forEach(id =>
     $p(id).addEventListener(id === "pq" ? "input" : "change", () => {
       if (id === "pctry") pCities();
       /* any filter change makes the old page number meaningless:
@@ -2180,11 +2300,14 @@ get("postings").then(d => {
     }));
 
   $p("pclear").addEventListener("click", () => {
-    ["pq", "pfam", "pctry", "pcity", "psen"]
+    ["pq", "pfam", "pctry", "pcity", "psen", "page"]
       .forEach(id => $p(id).value = "");
+    if ($p("pexclude-in")) $p("pexclude-in").value = "";
     $p("psort").value = "new";
     PSKILLS.clear();
+    PEXCL.clear();
     pSkillChips();
+    pExclChips();
     pCities();
     ppage = 1;
     pRender();
