@@ -7360,5 +7360,677 @@
   "metric": "ai_share_of_market",
   "dimension": "all",
   "value": 37.6
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "live_postings",
+  "dimension": "all",
+  "value": 1169.0
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "avg_age_days",
+  "dimension": "all",
+  "value": 66.6
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "pct_over_60d",
+  "dimension": "all",
+  "value": 37.5
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "ai_agents",
+  "value": 12.0
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "llm",
+  "value": 5.6
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "python",
+  "value": 2.9
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "genai",
+  "value": 2.2
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "java",
+  "value": 1.9
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "databricks",
+  "value": 1.8
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "azure",
+  "value": 1.7
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "sql",
+  "value": 1.7
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "cv",
+  "value": 1.7
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "aws",
+  "value": 1.7
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "rag",
+  "value": 1.5
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "sap",
+  "value": 1.4
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "datawarehouse",
+  "value": 1.1
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "cicd",
+  "value": 1.0
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "ai_eval",
+  "value": 1.0
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "javascript",
+  "value": 1.0
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "deeplearning",
+  "value": 0.9
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "finetuning",
+  "value": 0.9
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "openai_api",
+  "value": 0.9
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "etl",
+  "value": 0.9
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "powerbi",
+  "value": 0.7
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "dbt",
+  "value": 0.7
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "git",
+  "value": 0.7
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "snowflake",
+  "value": 0.7
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "spark",
+  "value": 0.5
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "kubernetes",
+  "value": 0.5
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "tableau",
+  "value": 0.4
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "nlp",
+  "value": 0.3
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "excel",
+  "value": 0.3
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "cpp",
+  "value": 0.3
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "react",
+  "value": 0.3
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "typescript",
+  "value": 0.3
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "csharp",
+  "value": 0.3
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "docker",
+  "value": 0.3
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "looker",
+  "value": 0.3
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "kafka",
+  "value": 0.3
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "angular",
+  "value": 0.3
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "kotlin",
+  "value": 0.3
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "hadoop",
+  "value": 0.2
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "qlik",
+  "value": 0.2
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "mssql",
+  "value": 0.2
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "pytorch",
+  "value": 0.2
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "synapse",
+  "value": 0.2
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "r_lang",
+  "value": 0.2
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "postgres",
+  "value": 0.2
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "terraform",
+  "value": 0.2
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "bigquery",
+  "value": 0.2
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "oracle",
+  "value": 0.2
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "gcp",
+  "value": 0.2
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "rust",
+  "value": 0.2
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "php",
+  "value": 0.2
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "flutter",
+  "value": 0.2
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "huggingface",
+  "value": 0.1
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "mysql",
+  "value": 0.1
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "prompting",
+  "value": 0.1
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "elastic",
+  "value": 0.1
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "featurestore",
+  "value": 0.1
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "airflow",
+  "value": 0.1
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "langchain",
+  "value": 0.1
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "flink",
+  "value": 0.1
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "ai consultant",
+  "value": 36.0
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "ai consultant",
+  "value": 54.5
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "ai engineer",
+  "value": 159.0
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "ai engineer",
+  "value": 71.1
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "ai research",
+  "value": 38.0
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "ai research",
+  "value": 52.2
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "analytics engineer",
+  "value": 19.0
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "analytics engineer",
+  "value": 47.8
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "backend engineer",
+  "value": 38.0
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "backend engineer",
+  "value": 106.3
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "bi developer",
+  "value": 14.0
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "bi developer",
+  "value": 89.3
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "data analyst",
+  "value": 98.0
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "data analyst",
+  "value": 44.1
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "data architect",
+  "value": 34.0
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "data architect",
+  "value": 65.8
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "data consultant",
+  "value": 34.0
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "data consultant",
+  "value": 73.9
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "data engineer",
+  "value": 202.0
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "data engineer",
+  "value": 60.8
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "data governance",
+  "value": 13.0
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "data governance",
+  "value": 32.8
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "data scientist",
+  "value": 132.0
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "data scientist",
+  "value": 55.0
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "devops / cloud",
+  "value": 54.0
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "devops / cloud",
+  "value": 109.2
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "dwh / etl",
+  "value": 7.0
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "dwh / etl",
+  "value": 64.3
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "frontend engineer",
+  "value": 15.0
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "frontend engineer",
+  "value": 162.7
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "fullstack engineer",
+  "value": 18.0
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "fullstack engineer",
+  "value": 75.4
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "genai / llm",
+  "value": 80.0
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "genai / llm",
+  "value": 64.5
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "ml engineer",
+  "value": 85.0
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "ml engineer",
+  "value": 68.8
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "mlops",
+  "value": 48.0
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "mlops",
+  "value": 61.6
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "mobile engineer",
+  "value": 15.0
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "mobile engineer",
+  "value": 98.5
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "software engineer",
+  "value": 30.0
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "software engineer",
+  "value": 58.7
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "ai_family_pct",
+  "dimension": "ai engineer",
+  "value": 35.7
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "ai_family_pct",
+  "dimension": "ml engineer",
+  "value": 19.1
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "ai_family_pct",
+  "dimension": "genai / llm",
+  "value": 17.9
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "ai_family_pct",
+  "dimension": "mlops",
+  "value": 10.8
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "ai_family_pct",
+  "dimension": "ai research",
+  "value": 8.5
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "ai_family_pct",
+  "dimension": "ai consultant",
+  "value": 8.1
+ },
+ {
+  "snapshot_date": "2026-12-28T00:00:00.000",
+  "metric": "ai_share_of_market",
+  "dimension": "all",
+  "value": 38.2
  }
 ]
